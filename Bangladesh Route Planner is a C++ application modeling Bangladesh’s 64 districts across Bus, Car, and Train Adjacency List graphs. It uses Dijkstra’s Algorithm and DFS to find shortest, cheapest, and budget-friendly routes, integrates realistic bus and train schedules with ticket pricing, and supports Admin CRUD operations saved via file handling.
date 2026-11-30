@@ -1,0 +1,5 @@
+Bangladesh Route Planner is a C++ application modeling Bangladesh’s 64 districts
+across Bus, Car, and Train Adjacency List graphs. It uses Dijkstra’s Algorithm
+and DFS to find shortest, cheapest, and budget-friendly routes, integrates
+realistic bus and train schedules with ticket pricing, and supports Admin CRUD
+operations saved via file handling.
